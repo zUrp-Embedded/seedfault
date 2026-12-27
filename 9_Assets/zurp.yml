@@ -31,11 +31,11 @@ description:
 poster: seedfault.webp
 posterAlt:
   en: >-
-    Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED,
-    under the slogan “Trust me, I'm an engineer”.
+    Provisional poster: an engineering drawing of three gears meshed in a triangle, therefore
+    locked, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.
   fr: >-
-    Affiche provisoire : un plan d'ingénieur d'une bicyclette à roues carrées, tamponné APPROVED,
-    sous le slogan « Trust me, I'm an engineer ».
+    Affiche provisoire : un plan d'ingénieur de trois engrenages engrenés en triangle, donc
+    bloqués, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer ».
 accent: '#4a6fa5'
 
 # Données de TEST : la forme d'une mesure, pas une mesure. Le planteur est fictif, le castor aussi.

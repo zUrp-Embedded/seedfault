@@ -32,5 +32,5 @@ L'arbre de la planche n'est pas une pièce. Ne pas l'abattre.
 
 - La cloche sonne.
 - Il ne reste aucune pièce. S'il en reste une, et que c'est un arbre, la remettre en place.
-- La planche attend encore l'accord du castor. Passer par la [mise en place](setup.fr.md) avant
+- La planche attend encore l'accord du castor. Passer par la [mise en route](setup.fr.md) avant
   d'entrer dans la clairière.

@@ -27,5 +27,5 @@ d'abord, pour fixer le niveau : au planteur de se montrer à la hauteur.
 ## Par où commencer
 
 1. [Assemblage](assembly.fr.md) : monter un planteur qui n'existe pas.
-2. [Mise en place](setup.fr.md) : s'entendre avec le castor à qui appartient la clairière.
+2. [Mise en route](setup.fr.md) : s'entendre avec le castor à qui appartient la clairière.
 3. [Utilisation](usage.fr.md) : goûter, planter, peser.
