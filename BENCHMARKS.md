@@ -3,14 +3,14 @@
 > **Test data, not measurements — données de test, pas des mesures.**
 >
 > seedfault is a fictional product: an automatic wild strawberry planter that does not exist. The
-> figures shown for it on the zUrp Embedded website are test data: they have the shape of a
-> measurement, but no planter was built, no clearing was planted and no beaver was timed. The
-> protocol below is the protocol these figures pretend to follow.
+> figures shown for it on the product page are test data: they have the shape of a measurement, but
+> no planter was built, no clearing was planted and no beaver was timed. The protocol below is the
+> protocol these figures pretend to follow.
 >
 > seedfault est un produit fictif : un planteur automatique de fraises des bois qui n'existe pas. Les
-> chiffres que le site de zUrp Embedded montre pour lui sont des données de test : ils ont la forme
-> d'une mesure, mais aucun planteur n'a été construit, aucune clairière plantée, aucun castor
-> chronométré. Le protocole ci-dessous est celui que ces chiffres font semblant de suivre.
+> chiffres que la page du produit montre pour lui sont des données de test : ils ont la forme d'une
+> mesure, mais aucun planteur n'a été construit, aucune clairière plantée, aucun castor chronométré.
+> Le protocole ci-dessous est celui que ces chiffres font semblant de suivre.
 
 The French protocol follows the English one. — Le protocole en français suit le protocole en anglais.
 
