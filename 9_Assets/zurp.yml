@@ -43,6 +43,8 @@ posterAlt:
   fr: >-
     Affiche provisoire : un plan d'ingénieur de trois engrenages engrenés en triangle, donc
     bloqués, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer ».
+# Remplace la miniature de l'affiche dans le tableau du README de l'org. Écrite une fois, sans langue.
+icon: seedfault-icon.webp
 accent: '#4a6fa5'
 
 # De vraies mesures, relevées une fois, refaisables par leur protocole (BENCHMARKS.md). Si le moteur
